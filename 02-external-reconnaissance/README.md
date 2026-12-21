@@ -10,10 +10,10 @@ Result: 1 live host identified — `192.168.80.10`
 Command: `nmap -p- -T4 192.168.80.10`
 Result:
 ```
-![Port Discovery Scan](2Screenshot_2026-12-21_03_14_04.png)
 22/tcp open  ssh
 80/tcp open  http
 ```
+![Port Discovery Scan](2Screenshot_2026-12-21_03_14_04.png)
 
 ## Service Enumeration
 Command: `nmap -sC -sV -p22,80 192.168.80.10`
