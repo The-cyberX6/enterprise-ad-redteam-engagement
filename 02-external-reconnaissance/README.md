@@ -20,6 +20,7 @@ Command: `nmap -sC -sV -p22,80 192.168.80.10`
 Result:
 - `22/tcp` — OpenSSH 8.2p1 (Ubuntu Linux)
 - `80/tcp` — Apache httpd 2.4.41 (Ubuntu), page title "Cyber WareFare Labs"
+![service Discovery Scan](3Screenshot_2026-12-21_03_15_23.png)
 
 ## Web Content Discovery
 Command: `gobuster dir -u http://192.168.80.10 -w /usr/share/wordlists/dirb/common.txt -x php,txt,html`
@@ -29,5 +30,7 @@ Key paths identified:
 - `add.php`, `career.php`, `report.php` — authenticated app functions
 - `test7.php` — LinkedIn URL submission (found via `career.php` source)
 - `sam.txt`, `config.php` — static/misc files
+![ Scan](5aScreenshot_2026-12-21_03_26_31.png) 
+![Scan](5bScreenshot_2026-12-21_03_28_12.png)
 
 **ATT&CK Mapping:** T1595 (Active Scanning), T1046 (Network Service Discovery), T1087 (Account Discovery)
