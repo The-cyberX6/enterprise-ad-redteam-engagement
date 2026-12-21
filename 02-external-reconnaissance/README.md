@@ -3,7 +3,7 @@
 ## Host Discovery
 Command: `nmap -sn 192.168.80.0/24`
 Result: 1 live host identified — `192.168.80.10`
-02-external-reconnaissance/1Screenshot_2026-12-21_03_11_39.png
+02-external-reconnaissance/
 ## Port Scan
 Command: `nmap -p- -T4 192.168.80.10`
 Result:
