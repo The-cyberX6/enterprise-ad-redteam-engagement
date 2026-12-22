@@ -5,7 +5,7 @@
 **Description:** The LFI vulnerability in `test7.php` (see
 `03-vulnerability-analysis`) exposed `/etc/passwd`, revealing a password
 planted in the GECOS field of user `privilege`.
-
+![Scan](10aScreenshot_2026-12-21_04_00_21.png)
 **Exploitation:**
 ```
 ssh privilege@192.168.80.10
