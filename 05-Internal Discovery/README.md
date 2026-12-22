@@ -8,7 +8,7 @@ dual-homed:
 
 This confirms the foothold host serves as the pivot point between the
 external and internal networks.
-
+![Scan](11Screenshot_2026-12-22_03_31_23.png)
 ## Privilege Note
 `sudo -l` showed the `privilege` user has unrestricted sudo rights
 (`(ALL : ALL) ALL`), granting full root access on this host.
