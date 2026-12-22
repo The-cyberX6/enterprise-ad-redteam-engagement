@@ -19,7 +19,7 @@ Password: Admin@962
 privilege@ubuntu-virtual-machine:~$ whoami
 privilege
 ```
-
+![Scan](10bScreenshot_2026-12-21_04_01_40.png)
 **ATT&CK Mapping:**
 - T1552.001 — Unsecured Credentials: Credentials In Files
 - T1078 — Valid Accounts
